@@ -1,0 +1,56 @@
+name: job_portal
+description: Job Portal App - CS473 Mobile Application Development 2
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  url_launcher: ^6.3.0
+  # HTTP & API
+  http: ^1.2.0
+  
+  # Local Database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  
+  # Hive for caching
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # JSON Serialization
+  json_annotation: ^4.8.1
+  
+  # Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # UI
+  fl_chart: ^0.68.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  flutter_slidable: ^3.0.1
+  
+  # Utils
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.8
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
